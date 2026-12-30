@@ -34,7 +34,9 @@ The analytical workflow spans:
 | Translational informatics | Drug–gene interaction screening and transcriptomic perturbation analysis using DGIdb, DSigDB and LINCS resources |
 | Reproducibility | Structured reports, analysis manifests, environment tracking and publication-oriented visualization |
 
-### ARIA Omics Workbench
+### Integrated Multi-Omics & Computational Biology Platform
+
+*Currently under development — working title: ARIA Omics Workbench.*
 An integrated scientific software platform under active development for bioinformatics, multi-omics and computational biology. Proprietary source code is not distributed through this profile.
 
 ### Automated bioinformatics workflows
