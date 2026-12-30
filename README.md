@@ -65,6 +65,12 @@ Public Wisconsin Diagnostic Breast Cancer dataset (569 observations, 30 image-de
 
 [View ROC demonstration and methodology](https://abbasghasemzadeh7-tech.github.io/#demo) · [Dataset documentation](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html)
 
+## Research methods gallery & CV
+
+Private research exports include multi-cohort effect-size synthesis, forest plots, leave-one-out sensitivity analysis and PSO feature selection with repeated-run stability diagnostics. Original findings and feature identities remain confidential.
+
+[Illustrative methods gallery](https://abbasghasemzadeh7-tech.github.io/#gallery) · [Printable CV](https://abbasghasemzadeh7-tech.github.io/cv.html)
+
 ## Project deliverables
 
 | Engagement | Typical outputs |
