@@ -6,6 +6,14 @@ I develop reproducible analytical workflows for complex biological datasets, int
 
 **Open to freelance scientific computing projects and research collaborations.**
 
+[Professional website & services](https://abbasghasemzadeh7-tech.github.io/) · [Research portfolio](#research--engineering-portfolio) · [Project inquiries](#working-together)
+
+## At a glance
+
+| 18 comparative analyses | ~90 students supported | R & Python |
+| --- | --- | --- |
+| Cancer and metabolic disease research | Collaborative research initiative | Reproducible scientific computing |
+
 ## Research & engineering portfolio
 
 ### Comparative cancer and metabolic disease genomics
@@ -56,7 +64,11 @@ Development of modular R and Python pipelines for dataset discovery, preprocessi
 
 I welcome inquiries from biotechnology teams, research laboratories and clients seeking rigorous, documented analytical solutions. Project scope, validation requirements and deliverables are agreed before work begins.
 
-For professional inquiries, please use the contact options on my GitHub profile.
+For professional inquiries, please use the contact options on my GitHub profile or visit my [professional website](https://abbasghasemzadeh7-tech.github.io/).
+
+To help scope a project, include your research question, dataset type and size, expected deliverables, timeline and budget range. Please do not share confidential data publicly.
+
+Typical deliverables include documented analysis workflows, quality-control summaries, publication-oriented figures, structured results tables and interpretation of limitations, as agreed for each project.
 
 ---
 
