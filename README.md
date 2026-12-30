@@ -1,12 +1,12 @@
 # Abbas Ghasemzadeh
 
-**Bioinformatics Researcher | Computational Biology | Scientific Software Engineering**
+**Bioinformatics Researcher | Feature Selection & Scientific Machine Learning | Computational Biology**
 
-I develop reproducible analytical workflows for complex biological datasets, integrating bulk transcriptomics, single-cell analysis, molecular networks and statistical validation using R and Python.
+I develop reproducible analytical workflows for complex biological datasets, integrating bulk transcriptomics, single-cell analysis, molecular networks, optimization-based feature selection and statistical validation using R, Python and MATLAB.
 
 **Open to freelance scientific computing projects and research collaborations.**
 
-[Professional website & services](https://abbasghasemzadeh7-tech.github.io/) · [ORCID](https://orcid.org/0009-0009-5941-5765) · [Research portfolio](#research--engineering-portfolio) · [Project inquiries](#working-together)
+[Professional website & services](https://abbasghasemzadeh7-tech.github.io/) · [ORCID](https://orcid.org/0009-0009-5941-5765) · [Research portfolio](#research--engineering-portfolio) · [Feature selection benchmark](https://abbasghasemzadeh7-tech.github.io/feature-selection.html) · [Project inquiries](#working-together)
 
 ## At a glance
 
@@ -37,10 +37,42 @@ The analytical workflow spans:
 ### Automated bioinformatics workflows
 Development of modular R and Python pipelines for dataset discovery, preprocessing, gene identifier mapping, statistical analysis, biological interpretation and reproducible reporting.
 
-## Meta-analysis & feature selection
+## Feature selection, optimization & scientific machine learning
 
-- **Meta-analysis:** multi-cohort transcriptomic integration, effect-size synthesis, heterogeneity assessment, batch-effect correction and cross-cohort validation, as appropriate to study design.
-- **Feature selection:** Genetic Algorithms (GA), Particle Swarm Optimization (PSO), Ant Colony Optimization (ACO), biomarker prioritization and leakage-aware model evaluation.
+I work with high-dimensional scientific data and the problem of selecting compact, interpretable feature subsets while assessing predictive generalization, optimization behavior and stability. Applications include molecular biomarker prioritization, expression data and classification problems.
+
+### Methods and algorithms
+
+| Family | Methods | Evaluation and purpose |
+| --- | --- | --- |
+| Filter | ANOVA F-statistic, mutual information | Feature ranking on training data |
+| Embedded | L1-regularized logistic coefficient ranking | Regularization-based selection on standardized training data |
+| Wrapper | Recursive Feature Elimination (RFE) | Iterative model-based subset reduction |
+| Evolutionary | Genetic Algorithm (GA) | Tournament selection, crossover, mutation, elitism |
+| Swarm | Particle Swarm Optimization (PSO) | Population search, velocity updates, personal/global best; random-key subset encoding in public demo |
+| Swarm | Ant Colony Optimization (ACO) | Pheromone-weighted subset construction, reinforcement and evaporation |
+| Baseline | All features | Quantifies the trade-off between predictive performance and subset size |
+
+### Scientific evaluation & deliverables
+
+- Repeated optimization runs and objective convergence (accuracy / error where appropriate), feature counts and run-time diagnostics.
+- Performance comparison: ROC-AUC, precision–recall, accuracy, sensitivity, specificity, balanced accuracy and confusion matrices.
+- Stability assessment: feature frequency, subset overlap (Jaccard index), independent-seed repetitions when scoped.
+- Leakage prevention: preprocessing, feature selection and model fitting confined to training folds; inner validation for stochastic wrapper search.
+- Reproducible outputs: selected-feature table, method settings, validation results, convergence and stability diagnostics, figures, scripts and methodological limitations.
+- MATLAB-based optimization result analysis, as well as reproducible Python and R workflows.
+
+### Reproducible benchmark — public data
+
+A new controlled educational comparison runs seven selectors (each targeting 7 features) and an all-feature baseline on the public Wisconsin Diagnostic Breast Cancer dataset (569 observations, 30 image-derived variables). All selectors are fitted within five outer training folds; GA, PSO and ACO use a three-fold inner ROC-AUC objective. The results are held-out predictions, not external clinical validation; the small stochastic search budget does not establish algorithm superiority.
+
+[Interactive feature selection benchmark](https://abbasghasemzadeh7-tech.github.io/feature-selection.html) · [Python reproduction code](https://github.com/abbasghasemzadeh7-tech/abbasghasemzadeh7-tech.github.io/blob/main/repro/feature_selection_benchmark.py) · [Benchmark data and settings](https://abbasghasemzadeh7-tech.github.io/assets/feature_benchmark.json)
+
+Previous unpublished feature-selection results and selected molecular candidates remain confidential.
+
+## Meta-analysis
+
+Multi-cohort transcriptomic integration, effect-size synthesis, heterogeneity assessment, batch-effect correction and cross-cohort validation, as appropriate to study design.
 
 ## Services for clients
 
@@ -49,7 +81,7 @@ Development of modular R and Python pipelines for dataset discovery, preprocessi
 - Single-cell RNA-seq analysis and analytical workflow development
 - Biomarker discovery and network-based candidate prioritization
 - Transcriptomic meta-analysis and cross-cohort validation
-- Machine learning and optimization-based feature selection (GA, PSO, ACO)
+- Scientific machine learning and feature selection (filter, embedded, RFE, GA, PSO, ACO), convergence, stability and held-out evaluation
 - Statistical validation and predictive model evaluation
 - Custom scientific software, workflow automation and troubleshooting
 - Scientific figures, structured reports and reproducible deliverables
@@ -72,14 +104,14 @@ Methods include effect-size synthesis, leave-one-out sensitivity and optimizatio
 | --- | --- |
 | Transcriptomics | QC report, differential expression tables, PCA, volcano plots and heatmaps |
 | Meta-analysis | Study-level effect estimates, forest plots, heterogeneity and sensitivity analysis |
-| Feature selection | Ranked features, optimization diagnostics and appropriately validated performance metrics |
+| Feature selection | Selected-feature tables, algorithm comparisons, convergence diagnostics, stability, held-out metrics and documented code |
 | Workflow engineering | Documented scripts, environment specifications and reproducible execution instructions |
 
 Outputs depend on data quality and agreed scope. These are deliverable examples, not published findings.
 
 ## Technical toolkit
 
-**Programming:** R, Python
+**Programming:** R, Python, MATLAB
 
 **Bioinformatics:** limma, edgeR, DESeq2, WGCNA, GEOquery, GSEA, STRING, Cytoscape, Harmony
 
