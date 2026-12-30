@@ -59,6 +59,12 @@ Development of modular R and Python pipelines for dataset discovery, preprocessi
 - Custom scientific software, workflow automation and troubleshooting
 - Scientific figures, structured reports and reproducible deliverables
 
+## Public-data demonstration
+
+Public Wisconsin Diagnostic Breast Cancer dataset (569 observations, 30 image-derived features). Standardization, ANOVA top-10 feature selection and logistic regression fitted inside each of five stratified cross-validation folds (seed 42). Pooled out-of-fold ROC-AUC: 0.9868. Educational benchmark; not genomic data, external validation, or clinical evidence.
+
+[View ROC demonstration and methodology](https://abbasghasemzadeh7-tech.github.io/#demo) · [Dataset documentation](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html)
+
 ## Project deliverables
 
 | Engagement | Typical outputs |
