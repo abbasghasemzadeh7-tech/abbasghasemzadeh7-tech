@@ -6,7 +6,7 @@ I develop reproducible analytical workflows for complex biological datasets, int
 
 **Open to freelance scientific computing projects and research collaborations.**
 
-[ORCID](https://orcid.org/0009-0009-5941-5765) · [Research portfolio](#research--engineering-portfolio) · [Project inquiries](#working-together)
+[Professional website & services](https://abbasghasemzadeh7-tech.github.io/) · [ORCID](https://orcid.org/0009-0009-5941-5765) · [Research portfolio](#research--engineering-portfolio) · [Project inquiries](#working-together)
 
 ## At a glance
 
@@ -36,7 +36,7 @@ The analytical workflow spans:
 
 ### Integrated Multi-Omics & Computational Biology Platform
 
-*Currently under development — working title: ARIA Omics Workbench.*
+*Private research software under active development.*
 An integrated scientific software platform under active development for bioinformatics, multi-omics and computational biology. Proprietary source code is not distributed through this profile.
 
 ### Automated bioinformatics workflows
@@ -59,6 +59,17 @@ Development of modular R and Python pipelines for dataset discovery, preprocessi
 - Custom scientific software, workflow automation and troubleshooting
 - Scientific figures, structured reports and reproducible deliverables
 
+## Project deliverables
+
+| Engagement | Typical outputs |
+| --- | --- |
+| Transcriptomics | QC report, differential expression tables, PCA, volcano plots and heatmaps |
+| Meta-analysis | Study-level effect estimates, forest plots, heterogeneity and sensitivity analysis |
+| Feature selection | Ranked features, optimization diagnostics and appropriately validated performance metrics |
+| Workflow engineering | Documented scripts, environment specifications and reproducible execution instructions |
+
+Outputs depend on data quality and agreed scope. These are deliverable examples, not published findings.
+
 ## Technical toolkit
 
 **Programming:** R, Python
@@ -73,7 +84,7 @@ Development of modular R and Python pipelines for dataset discovery, preprocessi
 
 I welcome inquiries from biotechnology teams, research laboratories and clients seeking rigorous, documented analytical solutions. Project scope, validation requirements and deliverables are agreed before work begins.
 
-For professional inquiries, please use the contact options on my GitHub profile.
+For professional inquiries, [email me directly](mailto:abbas.ghasemzadeh.work@gmail.com).
 
 To help scope a project, include your research question, dataset type and size, expected deliverables, timeline and budget range. Please do not share confidential data publicly.
 
