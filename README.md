@@ -17,7 +17,7 @@ I develop reproducible analytical workflows for complex biological datasets, int
 ## Research & engineering portfolio
 
 ### Comparative cancer and metabolic disease genomics
-A research portfolio comprising 18 comparative bioinformatics analyses investigating molecular relationships between cancer and metabolic diseases. Research is unpublished; results and proprietary implementation remain confidential.
+A research portfolio comprising 18 comparative bioinformatics analyses investigating molecular relationships between cancer and metabolic diseases. Research is unpublished; findings remain confidential.
 
 The analytical workflow spans:
 
@@ -33,11 +33,6 @@ The analytical workflow spans:
 | Single-cell transcriptomics | Harmony integration audits, cell-type annotation, donor-level signature scoring, pseudobulk differential expression, ligand–receptor analysis |
 | Translational informatics | Drug–gene interaction screening and transcriptomic perturbation analysis using DGIdb, DSigDB and LINCS resources |
 | Reproducibility | Structured reports, analysis manifests, environment tracking and publication-oriented visualization |
-
-### Integrated Multi-Omics & Computational Biology Platform
-
-*Private research software under active development.*
-An integrated scientific software platform under active development for bioinformatics, multi-omics and computational biology. Proprietary source code is not distributed through this profile.
 
 ### Automated bioinformatics workflows
 Development of modular R and Python pipelines for dataset discovery, preprocessing, gene identifier mapping, statistical analysis, biological interpretation and reproducible reporting.
@@ -104,7 +99,7 @@ Typical deliverables include documented analysis workflows, quality-control summ
 
 ---
 
-**Research confidentiality:** This public portfolio describes capabilities and project scope only. No proprietary source code, unpublished findings, candidate genes, confidential datasets or original research figures are included. Described workflows are research experience, not claims of peer-reviewed or clinical validation.
+**Research confidentiality:** This public portfolio describes capabilities and project scope only. No unpublished findings, candidate genes, confidential datasets or original research figures are included. Described workflows are research experience, not claims of peer-reviewed or clinical validation.
 
 
 **Business inquiries:** [abbas.ghasemzadeh.work@gmail.com](mailto:abbas.ghasemzadeh.work@gmail.com)
