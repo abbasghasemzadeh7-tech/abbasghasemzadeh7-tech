@@ -40,13 +40,20 @@ An integrated scientific software platform under active development for bioinfor
 ### Automated bioinformatics workflows
 Development of modular R and Python pipelines for dataset discovery, preprocessing, gene identifier mapping, statistical analysis, biological interpretation and reproducible reporting.
 
+## Meta-analysis & feature selection
+
+- **Meta-analysis:** multi-cohort transcriptomic integration, effect-size synthesis, heterogeneity assessment, batch-effect correction and cross-cohort validation, as appropriate to study design.
+- **Feature selection:** Genetic Algorithms (GA), Particle Swarm Optimization (PSO), Ant Colony Optimization (ACO), biomarker prioritization and leakage-aware model evaluation.
+
 ## Services for clients
 
 - End-to-end bulk RNA-seq and microarray analysis
 - GEO and TCGA data analysis and multi-cohort integration
 - Single-cell RNA-seq analysis and analytical workflow development
 - Biomarker discovery and network-based candidate prioritization
-- Statistical validation, machine learning and feature selection
+- Transcriptomic meta-analysis and cross-cohort validation
+- Machine learning and optimization-based feature selection (GA, PSO, ACO)
+- Statistical validation and predictive model evaluation
 - Custom scientific software, workflow automation and troubleshooting
 - Scientific figures, structured reports and reproducible deliverables
 
