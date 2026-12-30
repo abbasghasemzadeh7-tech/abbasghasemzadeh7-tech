@@ -6,18 +6,18 @@ I develop reproducible analytical workflows for complex biological datasets, int
 
 **Open to freelance scientific computing projects and research collaborations.**
 
-[Professional website & services](https://abbasghasemzadeh7-tech.github.io/) · [Research portfolio](#research--engineering-portfolio) · [Project inquiries](#working-together)
+[ORCID](https://orcid.org/0009-0009-5941-5765) · [Research portfolio](#research--engineering-portfolio) · [Project inquiries](#working-together)
 
 ## At a glance
 
-| 18 comparative analyses | ~90 students supported | R & Python |
+| 18 comparative analyses | Integrated multi-omics | R & Python |
 | --- | --- | --- |
-| Cancer and metabolic disease research | Collaborative research initiative | Reproducible scientific computing |
+| Cancer and metabolic disease research | Systems biology and molecular networks | Reproducible scientific computing |
 
 ## Research & engineering portfolio
 
 ### Comparative cancer and metabolic disease genomics
-A research initiative comprising 18 comparative bioinformatics analyses and supporting approximately 90 student researchers. Research is unpublished; results and proprietary implementation remain confidential.
+A research portfolio comprising 18 comparative bioinformatics analyses investigating molecular relationships between cancer and metabolic diseases. Research is unpublished; results and proprietary implementation remain confidential.
 
 The analytical workflow spans:
 
@@ -64,7 +64,7 @@ Development of modular R and Python pipelines for dataset discovery, preprocessi
 
 I welcome inquiries from biotechnology teams, research laboratories and clients seeking rigorous, documented analytical solutions. Project scope, validation requirements and deliverables are agreed before work begins.
 
-For professional inquiries, please use the contact options on my GitHub profile or visit my [professional website](https://abbasghasemzadeh7-tech.github.io/).
+For professional inquiries, please use the contact options on my GitHub profile.
 
 To help scope a project, include your research question, dataset type and size, expected deliverables, timeline and budget range. Please do not share confidential data publicly.
 
