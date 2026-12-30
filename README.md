@@ -82,3 +82,6 @@ Typical deliverables include documented analysis workflows, quality-control summ
 ---
 
 **Research confidentiality:** This public portfolio describes capabilities and project scope only. No proprietary source code, unpublished findings, candidate genes, confidential datasets or original research figures are included. Described workflows are research experience, not claims of peer-reviewed or clinical validation.
+
+
+**Business inquiries:** [abbas.ghasemzadeh.work@gmail.com](mailto:abbas.ghasemzadeh.work@gmail.com)
