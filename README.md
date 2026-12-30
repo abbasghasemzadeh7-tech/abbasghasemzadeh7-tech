@@ -1,47 +1,63 @@
 # Abbas Ghasemzadeh
 
-**Bioinformatics Researcher | Scientific Software Developer | R & Python**
+**Bioinformatics Researcher | Computational Biology | Scientific Software Engineering**
 
-Open to freelance projects and research collaborations in computational biology, genomics and scientific software engineering.
+I develop reproducible analytical workflows for complex biological datasets, integrating bulk transcriptomics, single-cell analysis, molecular networks and statistical validation using R and Python.
 
-## How I can help
+**Open to freelance scientific computing projects and research collaborations.**
 
-| Service | Deliverables |
+## Research & engineering portfolio
+
+### Comparative cancer and metabolic disease genomics
+A research initiative comprising 18 comparative bioinformatics analyses and supporting approximately 90 student researchers. Research is unpublished; results and proprietary implementation remain confidential.
+
+The analytical workflow spans:
+
+| Domain | Technical capabilities |
 | --- | --- |
-| Transcriptomics | RNA-seq and microarray analysis, differential expression, quality control |
-| Cancer genomics | GEO and TCGA analysis, biomarker prioritization, biological interpretation |
-| Network biology | WGCNA, pathway enrichment, GSEA and protein interaction analysis |
-| Data integration | Multi-cohort analysis, batch-effect assessment and reproducible workflows |
-| Machine learning | Feature selection, model evaluation and scientific visualization |
-| Scientific software | Custom R and Python pipelines, automation and analytical applications |
-
-## Selected work
+| Multi-cohort transcriptomics | Expression QC, PCA, sample correlation, differential expression, cohort-aware sensitivity analysis |
+| Systems biology | Signed WGCNA, TOM-based networks, module-trait relationships, module overlap and preservation |
+| Functional genomics | GSEA, pathway enrichment and comparative pathway activity |
+| Network medicine | STRING PPI networks, six-metric hub prioritization, dense-subnetwork analysis, Cytoscape exports |
+| Regulatory genomics | TF–miRNA–mRNA–lncRNA networks, TRRUST and miRTarBase evidence integration |
+| Tumor microenvironment | Immune marker-signature scoring, case-only correlation, multiple-testing correction and confounding audits |
+| Biomarker evaluation | ROC/AUC, DeLong confidence intervals, per-cohort evaluation and leave-one-cohort-out validation workflows |
+| Single-cell transcriptomics | Harmony integration audits, cell-type annotation, donor-level signature scoring, pseudobulk differential expression, ligand–receptor analysis |
+| Translational informatics | Drug–gene interaction screening and transcriptomic perturbation analysis using DGIdb, DSigDB and LINCS resources |
+| Reproducibility | Structured reports, analysis manifests, environment tracking and publication-oriented visualization |
 
 ### ARIA Omics Workbench
-An integrated scientific software platform under active development for bioinformatics, multi-omics and computational biology. The source code is proprietary and is not distributed through this profile.
-
-### Cancer and metabolic disease research
-Conducted 18 comparative bioinformatics analyses investigating molecular associations between cancer and metabolic diseases, supporting a collaborative research initiative involving approximately 90 students.
+An integrated scientific software platform under active development for bioinformatics, multi-omics and computational biology. Proprietary source code is not distributed through this profile.
 
 ### Automated bioinformatics workflows
-Developed workflows for dataset discovery, preprocessing, gene identifier mapping, differential expression, co-expression analysis and functional interpretation.
+Development of modular R and Python pipelines for dataset discovery, preprocessing, gene identifier mapping, statistical analysis, biological interpretation and reproducible reporting.
+
+## Services for clients
+
+- End-to-end bulk RNA-seq and microarray analysis
+- GEO and TCGA data analysis and multi-cohort integration
+- Single-cell RNA-seq analysis and analytical workflow development
+- Biomarker discovery and network-based candidate prioritization
+- Statistical validation, machine learning and feature selection
+- Custom scientific software, workflow automation and troubleshooting
+- Scientific figures, structured reports and reproducible deliverables
 
 ## Technical toolkit
 
-**Languages:** R, Python
+**Programming:** R, Python
 
-**Bioinformatics:** limma, edgeR, DESeq2, WGCNA, GEOquery, GSEA
+**Bioinformatics:** limma, edgeR, DESeq2, WGCNA, GEOquery, GSEA, STRING, Cytoscape, Harmony
 
-**Data science:** Statistical modeling, machine learning, feature selection, data visualization
+**Scientific computing:** NumPy, SciPy, pandas, NetworkX, Matplotlib
 
 **Research background:** Computational biology and experimental molecular biology
 
 ## Working together
 
-I welcome inquiries about research collaborations, custom analytical pipelines and scientific software projects. My focus is reproducible analysis, transparent methodology and clearly documented deliverables.
+I welcome inquiries from biotechnology teams, research laboratories and clients seeking rigorous, documented analytical solutions. Project scope, validation requirements and deliverables are agreed before work begins.
 
 For professional inquiries, please use the contact options on my GitHub profile.
 
 ---
 
-This public portfolio contains project summaries only. Proprietary source code, confidential datasets and unpublished research results are not included.
+**Research confidentiality:** This public portfolio describes capabilities and project scope only. No proprietary source code, unpublished findings, candidate genes, confidential datasets or original research figures are included. Described workflows are research experience, not claims of peer-reviewed or clinical validation.
