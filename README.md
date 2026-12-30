@@ -58,13 +58,13 @@ Development of modular R and Python pipelines for dataset discovery, preprocessi
 
 Public Wisconsin Diagnostic Breast Cancer dataset (569 observations, 30 image-derived features). Standardization, ANOVA top-10 feature selection and logistic regression fitted inside each of five stratified cross-validation folds (seed 42). Pooled out-of-fold ROC-AUC: 0.9868. Educational benchmark; not genomic data, external validation, or clinical evidence.
 
-[View ROC demonstration and methodology](https://abbasghasemzadeh7-tech.github.io/#demo) · [Dataset documentation](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html)
+[View ROC demonstration and methodology](https://abbasghasemzadeh7-tech.github.io/#case-benchmark) · [Dataset documentation](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html)
 
 ## Research methods gallery & CV
 
-Private research exports include multi-cohort effect-size synthesis, forest plots, leave-one-out sensitivity analysis and PSO feature selection with repeated-run stability diagnostics. Original findings and feature identities remain confidential.
+Methods include effect-size synthesis, leave-one-out sensitivity and optimization diagnostics. The public gallery contains eight independently reproduced WDBC benchmark analyses and fourteen clearly labeled synthetic demonstrations. Original research findings remain confidential.
 
-[Illustrative methods gallery](https://abbasghasemzadeh7-tech.github.io/#gallery) · [Printable CV](https://abbasghasemzadeh7-tech.github.io/cv.html)
+[Interactive methods gallery — 22 charts](https://abbasghasemzadeh7-tech.github.io/#gallery) · [CV (PDF)](https://abbasghasemzadeh7-tech.github.io/assets/Abbas_Ghasemzadeh_CV.pdf) · [Online CV](https://abbasghasemzadeh7-tech.github.io/cv.html)
 
 ## Project deliverables
 
@@ -102,4 +102,4 @@ Typical deliverables include documented analysis workflows, quality-control summ
 **Research confidentiality:** This public portfolio describes capabilities and project scope only. No unpublished findings, candidate genes, confidential datasets or original research figures are included. Described workflows are research experience, not claims of peer-reviewed or clinical validation.
 
 
-**Business inquiries:** [abbas.ghasemzadeh.work@gmail.com](mailto:abbas.ghasemzadeh.work@gmail.com)
+
