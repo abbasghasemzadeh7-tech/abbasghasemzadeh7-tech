@@ -53,6 +53,21 @@ I work with high-dimensional scientific data and the problem of selecting compac
 | Swarm | Ant Colony Optimization (ACO) | Pheromone-weighted subset construction, reinforcement and evaporation |
 | Baseline | All features | Quantifies the trade-off between predictive performance and subset size |
 
+### Extended project methods
+
+Available according to study design and agreed scope (not all included in the public benchmark):
+
+| Family | Methods |
+| --- | --- |
+| Statistical filters | ANOVA, Welch, Spearman, mutual information, variance screening, mRMR-MI and correlation-based mRMR proxy. |
+| Regularized & latent-variable selection | LASSO, Elastic Net, Ridge and PLS-VIP. |
+| Tree-based importance | Random Forest, Extra Trees and Gradient Boosting. |
+| SVM-based selection | Linear SVM ranking and SVM-RFE. |
+| Evolutionary & swarm search | GA, PSO, ACO, ICA and CUK. |
+| Additional heuristic search | WCC, LCA, LA, HTS, FOA and DSOS. |
+
+Heuristic variants are documented per project; exact equivalence to published optimizers is not implied. Candidate prioritization from DEG or WGCNA, repeated nested cross-validation, consensus signatures, subject/cohort-aware splits and independent-cohort validation are available where appropriate.
+
 ### Scientific evaluation & deliverables
 
 - Repeated optimization runs and objective convergence (accuracy / error where appropriate), feature counts and run-time diagnostics.
@@ -81,7 +96,7 @@ Multi-cohort transcriptomic integration, effect-size synthesis, heterogeneity as
 - Single-cell RNA-seq analysis and analytical workflow development
 - Biomarker discovery and network-based candidate prioritization
 - Transcriptomic meta-analysis and cross-cohort validation
-- Scientific machine learning and feature selection (filter, embedded, RFE, GA, PSO, ACO), convergence, stability and held-out evaluation
+- Scientific machine learning and feature selection (27 methods across statistical, model-based and heuristic families), consensus panels, convergence, stability and held-out evaluation
 - Statistical validation and predictive model evaluation
 - Custom scientific software, workflow automation and troubleshooting
 - Scientific figures, structured reports and reproducible deliverables
