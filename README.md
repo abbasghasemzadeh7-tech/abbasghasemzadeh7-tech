@@ -55,35 +55,36 @@ I work with high-dimensional scientific data and the problem of selecting compac
 
 ### Extended project methods
 
-Available according to study design and agreed scope (not all included in the public benchmark):
+Method families are selected to match the research question, dataset, and validation design. The list describes services, not software internals; not every method appears in the public educational benchmark.
 
-| Family | Methods |
+| Family | Services |
 | --- | --- |
-| Statistical filters | ANOVA, Welch, Spearman, mutual information, variance screening, mRMR-MI and correlation-based mRMR proxy. |
-| Regularized & latent-variable selection | LASSO, Elastic Net, Ridge and PLS-VIP. |
-| Tree-based importance | Random Forest, Extra Trees and Gradient Boosting. |
-| SVM-based selection | Linear SVM ranking and SVM-RFE. |
-| Evolutionary & swarm search | GA, PSO, ACO, ICA and CUK. |
-| Additional heuristic search | WCC, LCA, LA, HTS, FOA and DSOS. |
+| Statistical and information-based selection | ANOVA, Welch, Spearman, mutual information, variance screening, mRMR and ReliefF-style ranking; redundancy assessment. |
+| Regularized and latent-variable selection | LASSO, Elastic Net, Ridge and PLS-VIP. |
+| Model-based importance | Random Forest, Extra Trees, Gradient Boosting, XGBoost, Boruta-style relevance assessment and SVM-based ranking. |
+| Wrapper selection | RFE, SVM-RFE and model-guided subset comparison. |
+| Evolutionary and swarm optimization | GA, PSO, ACO, differential evolution (DE), grey wolf (GWO) and whale (WOA) optimization variants; ICA and CUK. |
+| Additional heuristic search | WCC, LCA, LA, HTS, FOA and DSOS, where appropriate. |
+| Consensus biomarker selection | Comparative selector benchmarking, recurrent features, consensus panels, subset-size trade-offs and DEG/WGCNA-informed candidate prioritization. |
 
-Heuristic variants are documented per project; exact equivalence to published optimizers is not implied. Candidate prioritization from DEG or WGCNA, repeated nested cross-validation, consensus signatures, subject/cohort-aware splits and independent-cohort validation are available where appropriate.
+Heuristic and relevance-ranking variants are scoped and documented per project; exact equivalence to published implementations is not implied.
 
 ### Scientific evaluation & deliverables
 
-- Repeated optimization runs and objective convergence (accuracy / error where appropriate), feature counts and run-time diagnostics.
-- Performance comparison: ROC-AUC, precision–recall, accuracy, sensitivity, specificity, balanced accuracy and confusion matrices.
-- Stability assessment: feature frequency, subset overlap (Jaccard index), independent-seed repetitions when scoped.
-- Leakage prevention: preprocessing, feature selection and model fitting confined to training folds; inner validation for stochastic wrapper search.
-- Reproducible outputs: selected-feature table, method settings, validation results, convergence and stability diagnostics, figures, scripts and methodological limitations.
-- MATLAB-based optimization result analysis, as well as reproducible Python and R workflows.
+- **Reliable model evaluation:** repeated nested cross-validation, subject/cohort-aware splitting, train-only preprocessing and selection, and independent-cohort validation when compatible data are available.
+- **Comparative performance:** ROC and precision–recall, AUC/AP, balanced accuracy, sensitivity, specificity, MCC, confusion matrices, bootstrap uncertainty and appropriate statistical comparisons (including DeLong where its assumptions hold).
+- **Selection robustness:** feature frequencies, consensus gene panels, subset overlap, repeated runs, convergence diagnostics and sensitivity to feature-set size.
+- **Model interpretation and calibration:** SHAP-based explanations, feature importance, calibration curves, Brier scores and decision-curve analysis when appropriate to research design and available outcomes.
+- **Survival-oriented validation:** Cox regression and Kaplan–Meier analysis for selected candidate signatures, conditional on suitable time-to-event metadata.
+- **Project delivery:** ranked feature tables, validated panels, comparative metrics, publication-quality figures, a documented methods/limitations report, and agreed project-specific reproducibility materials. Private source code, proprietary implementations and unpublished results are not deliverables by default.
 
 ### Reproducible benchmark — public data
 
 A new controlled educational comparison runs seven selectors (each targeting 7 features) and an all-feature baseline on the public Wisconsin Diagnostic Breast Cancer dataset (569 observations, 30 image-derived variables). All selectors are fitted within five outer training folds; GA, PSO and ACO use a three-fold inner ROC-AUC objective. The results are held-out predictions, not external clinical validation; the small stochastic search budget does not establish algorithm superiority.
 
-[Interactive feature selection benchmark](https://abbasghasemzadeh7-tech.github.io/feature-selection.html) · [Python reproduction code](https://github.com/abbasghasemzadeh7-tech/abbasghasemzadeh7-tech.github.io/blob/main/repro/feature_selection_benchmark.py) · [Benchmark data and settings](https://abbasghasemzadeh7-tech.github.io/assets/feature_benchmark.json)
+[Interactive feature selection benchmark](https://abbasghasemzadeh7-tech.github.io/feature-selection.html) · [Independent public-data benchmark script](https://github.com/abbasghasemzadeh7-tech/abbasghasemzadeh7-tech.github.io/blob/main/repro/feature_selection_benchmark.py) · [Benchmark data and settings](https://abbasghasemzadeh7-tech.github.io/assets/feature_benchmark.json)
 
-Previous unpublished feature-selection results and selected molecular candidates remain confidential.
+Previous unpublished feature-selection results and selected molecular candidates remain confidential. The separately published educational benchmark uses public data and is independent of private research implementations.
 
 ## Meta-analysis
 
@@ -96,7 +97,7 @@ Multi-cohort transcriptomic integration, effect-size synthesis, heterogeneity as
 - Single-cell RNA-seq analysis and analytical workflow development
 - Biomarker discovery and network-based candidate prioritization
 - Transcriptomic meta-analysis and cross-cohort validation
-- Scientific machine learning and feature selection (27 methods across statistical, model-based and heuristic families), consensus panels, convergence, stability and held-out evaluation
+- Advanced scientific machine learning and feature selection across statistical, model-based, wrapper and heuristic families; consensus panels, nested validation, stability, explainability and calibration
 - Statistical validation and predictive model evaluation
 - Custom scientific software, workflow automation and troubleshooting
 - Scientific figures, structured reports and reproducible deliverables
@@ -119,7 +120,7 @@ Methods include effect-size synthesis, leave-one-out sensitivity and optimizatio
 | --- | --- |
 | Transcriptomics | QC report, differential expression tables, PCA, volcano plots and heatmaps |
 | Meta-analysis | Study-level effect estimates, forest plots, heterogeneity and sensitivity analysis |
-| Feature selection | Selected-feature tables, algorithm comparisons, convergence diagnostics, stability, held-out metrics and documented code |
+| Feature selection | Ranked feature tables, consensus panels, model comparisons, convergence, stability, calibrated evaluation and documented methodology |
 | Workflow engineering | Documented scripts, environment specifications and reproducible execution instructions |
 
 Outputs depend on data quality and agreed scope. These are deliverable examples, not published findings.
